@@ -24,7 +24,7 @@ Semantic Seed helps users create cryptographically secure BIP39 seed phrases tha
 
 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/semantic-seed
+git clone https://github.com/ddecoene/semantic-seed
 cd semantic-seed
 ```
 
